@@ -1,5 +1,7 @@
 # Independent Audit Summary: The (B)-Conjecture and Hereditary Convexity
 
+> Correction, 30 December 2026. Question 15 was answered earlier by others: Zhen Wang, "A smooth counterexample to hereditary convexity of even log-concave measures", Zenodo, doi:10.5281/zenodo.25739671, 29 December 2026, posted about 19 hours before our release. Further results here, for which the gate found no earlier source: the necessary condition through Ball's 1-body, the failure for every linear image, and the violation by conditioned measures on convex sets. That search (arXiv, Zenodo, DataCite, GitHub, web) did not cover MathSciNet, zbMATH, journal sites or citation databases.
+
 Date: 2026-12-30
 Targets:
 - `PROOF.md`
@@ -17,7 +19,7 @@ Every mathematical statement, verbatim definition match, analytic proof step, ex
    - Theorem 1 and Corollary 2 refute this question in full generality, even modulo GL_n(R), and even when restricted to conditioned measures d eta = mu(K)^(-1) 1_K d mu on compact origin-symmetric C^inf_+ convex bodies K.
 
 2. Literature novelty through 30 December 2026:
-   - Independent sweeps across arXiv (confirming v1, v2, v1 remain the latest versions of arXiv:2506.16941, arXiv:2602.23350, and arXiv:2611.08283, and auditing citing 2026 preprints), Hexagon Math, Zenodo API, OpenAI's math repository (`github.com/openai/math`), and Palomar Registry confirm zero prior disproof of Question 15 / Question 16 (`q:ce`) and zero prior proof of Ball's 1-body Euclidean-ball / ellipsoid obstruction to hereditary convexity.
+   - Independent sweeps across arXiv (confirming v1, v2, v1 remain the latest versions of arXiv:2506.16941, arXiv:2602.23350, and arXiv:2611.08283, and auditing citing 2026 preprints), Hexagon Math, Zenodo API, OpenAI's math repository (`github.com/openai/math`), and Palomar Registry found, in that audit, no prior disproof of Question 15 (this was wrong, see the correction above) and no prior proof of Ball's 1-body Euclidean-ball / ellipsoid obstruction to hereditary convexity.
 
 3. Line-by-line proof and numerical audit:
    - Theorem 1 and Corollary 2 are complete and gap-free. Every step was verified from scratch: automatic global linear lower bound W(x) >= a_0 |x| - b_0 from evenness, convexity, and integrability; validity of the Gaussian tilt nu_alpha and positivity of E_{nu_alpha}[L_mu(|x|^2 / 2)]; uniform dominated convergence under x = t u + alpha^(-1/2) s; 1D integration by parts giving <u, g(u)> = 1; first-order perturbation around A_0 = I_n - u u^T yielding Phi'(0) = -<g(u), q>; differentiation of Z(u) under the integral sign; (-1)-homogeneity transfer of ||x||_{K_1(f)} = 2 / Z(x) under S in GL_n(R); and D_4-symmetry non-ellipsoid proof for W(x, y) = (eps/2)(x^2 + y^2) + x^p + y^p (even p >= 4, eps >= 0), extending to B_n symmetry in all dimensions n >= 2.

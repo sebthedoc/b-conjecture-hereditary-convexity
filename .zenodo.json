@@ -1,7 +1,7 @@
 {
   "title": "A Necessary Condition for Hereditary Convexity and Disproof of Question 15 / Question 16",
   "upload_type": "software",
-  "description": "Standalone proof report, self-contained Python exact rational and 50-digit mpmath witness verification script, and independent audit summary proving a geometric necessary condition for hereditary convexity of even log-concave probability measures on R^n (n >= 2): Ball's 1-body K_1(f) must be a Euclidean ball (or an ellipsoid modulo GL_n(R)). As a corollary, the D_4-symmetric smooth strictly log-concave measures with potential W(x, y) = (eps/2)(x^2 + y^2) + x^p + y^p (even p >= 4, eps >= 0) fail hereditary convexity for every S in GL_2(R), disproving Question 15 (label q:ce) of Cordero-Erausquin and Eskenazis (arXiv:2506.16941v1), cited as Question 16 in Armeniakos and Ulivelli (arXiv:2602.23350v2).",
+  "description": "Standalone proof report, self-contained Python exact rational and 50-digit mpmath witness verification script, and independent audit summary proving a geometric necessary condition for hereditary convexity of even log-concave probability measures on R^n (n >= 2): Ball's 1-body K_1(f) must be a Euclidean ball (or an ellipsoid modulo GL_n(R)). As a corollary, the D_4-symmetric smooth strictly log-concave measures with potential W(x, y) = (eps/2)(x^2 + y^2) + x^p + y^p (even p >= 4, eps >= 0) fail hereditary convexity for every S in GL_2(R), disproving Question 15 (label q:ce) of Cordero-Erausquin and Eskenazis (arXiv:2506.16941v1), cited as Question 16 in Armeniakos and Ulivelli (arXiv:2602.23350v2). Question 15 was answered earlier by Zhen Wang (doi:10.5281/zenodo.25739671, 29 December 2026).",
   "creators": [
     {
       "name": "Sonntag, Sebastian",

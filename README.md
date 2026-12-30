@@ -1,5 +1,7 @@
 # The (B)-Conjecture and Hereditary Convexity: Necessary Condition and Disproof of Question 15 / Question 16
 
+> Correction, 30 December 2026. Question 15 was answered earlier by others: Zhen Wang, "A smooth counterexample to hereditary convexity of even log-concave measures", Zenodo, doi:10.5281/zenodo.25739671, 29 December 2026, posted about 19 hours before our release. Further results here, for which the gate found no earlier source: the necessary condition through Ball's 1-body, the failure for every linear image, and the violation by conditioned measures on convex sets. That search (arXiv, Zenodo, DataCite, GitHub, web) did not cover MathSciNet, zbMATH, journal sites or citation databases.
+
 This standalone package contains a self-contained proof, exact rational and high-precision numerical verification script, and independent audit summary establishing a necessary condition for hereditary convexity of even log-concave probability measures on R^n (n >= 2) and disproving Question 15 (label `q:ce`) of Cordero-Erausquin and Eskenazis (arXiv:2506.16941v1), cited as Question 16 in Armeniakos and Ulivelli (arXiv:2602.23350v2), even modulo GL_n(R).
 
 ## Main Results
@@ -26,10 +28,17 @@ This standalone package contains a self-contained proof, exact rational and high
 
 ## Contextual Note on the (B)-Conjecture
 
-In R^2, the logarithmic Brunn-Minkowski inequality and hence the (B)-conjecture hold for all even log-concave measures (Saroglou, Mathematika 62, 2016). In general dimensions n >= 3, on 23 September 2026 OpenAI released "The logarithmic Brunn-Minkowski conjecture" together with a Lean 4 formalization (`github.com/openai/math`, Family 091, also noted in arXiv:2611.08283v1), deriving the scalar-dilation (B)-conjecture for all even log-concave Radon measures via Saroglou's transfer theorem without addressing hereditary convexity or arXiv:2506.16941v1. Theorem 1 and Corollary 2 show that hereditary convexity is strictly stronger than log-BM, dimensional BM, and the (B)-conjecture, failing across all n >= 2 even modulo GL_n(R).
+In R^2, the logarithmic Brunn-Minkowski inequality and hence the (B)-conjecture hold for all even log-concave measures (Saroglou, Mathematika 62, 2016). In general dimensions n >= 3, on 23 September 2026 OpenAI released "The logarithmic Brunn-Minkowski conjecture" together with a Lean 4 formalization (`github.com/openai/math`, Family 091, also noted in arXiv:2611.08283v1), deriving the scalar-dilation (B)-conjecture for all even log-concave Radon measures via Saroglou's transfer theorem without addressing hereditary convexity or arXiv:2506.16941v1. Theorem 1 and Corollary 2 show that in R^2 hereditary convexity is strictly stronger than the dimensional BM property and the (B)-conjecture. For n >= 3 they show only that hereditary convexity fails, even modulo GL_n(R).
+
+## Lean 4
+
+Lean 4 with Mathlib v4.36.0 checks the following. Let n >= 2 and let W be an even convex C^2 potential on R^n with exp(-W) integrable and first and second derivatives polynomially bounded. If the probability measure proportional to exp(-W) is hereditarily convex in the sense of Definition 8 of arXiv:2506.16941v1 (it is enough to test smooth positive densities, or only the measure conditioned on origin-centred ellipsoids), then Ball's 1-body of exp(-W) is a Euclidean ball. Consequently, for every even p >= 4, eps >= 0, n >= 2 and S in GL_n(R), the image under S of the measure proportional to exp(-eps|x|^2/2 - sum x_i^p) is not hereditarily convex. This gives a further negative answer to Question 15 of that paper; the first we know of is Zhen Wang's preprint of 29 December 2026 (doi:10.5281/zenodo.25739671).
+
+Not formalised: the slab version of the conditioned-measure argument, that the ellipsoids are smooth convex bodies, all numerical and rational witnesses, that any measure is hereditarily convex, and the comparison with the (B)-conjecture and dimensional Brunn-Minkowski. Nothing is said about the (B)-conjecture.
 
 ## Files
 
+- `BConj.lean`, `STATEMENT.md`: the Lean 4 formalisation and its statements.
 - `PROOF.md`: complete statement, analytic proof, exact rational and high-precision verification tables, literature review, and scope notes.
 - `GATE.md`: independent audit summary covering verbatim definition matching, literature novelty through 30 December 2026, line-by-line proof verification, and 60-digit numerical cross-checks (verdict: PASS).
 - `verify_witnesses.py`: self-contained Python 3 verification script using `fractions.Fraction` and `mpmath` (`dps = 50`).

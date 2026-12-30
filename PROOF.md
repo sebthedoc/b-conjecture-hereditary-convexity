@@ -1,5 +1,7 @@
 # A Necessary Condition for Hereditary Convexity and Disproof of Question 15 / Question 16
 
+> Correction, 30 December 2026. Question 15 was answered earlier by others: Zhen Wang, "A smooth counterexample to hereditary convexity of even log-concave measures", Zenodo, doi:10.5281/zenodo.25739671, 29 December 2026, posted about 19 hours before our release. Further results here, for which the gate found no earlier source: the necessary condition through Ball's 1-body, the failure for every linear image, and the violation by conditioned measures on convex sets. That search (arXiv, Zenodo, DataCite, GitHub, web) did not cover MathSciNet, zbMATH, journal sites or citation databases.
+
 Date: 30 Dec 2026
 Target problem: Hereditary convexity of even log-concave measures (Cordero-Erausquin and Eskenazis, arXiv:2506.16941v1; Armeniakos and Ulivelli, arXiv:2602.23350v2) in connection with the (B)-conjecture (Latala ICM 2002; Cordero-Erausquin, Fradelizi, and Maurey, J. Funct. Anal. 214(2), 2004, pp. 410-427).
 
@@ -19,7 +21,7 @@ Summary of outcomes:
 
 3. Explicit verification: For W(x, y) = (1/200)(x^2 + y^2) + x^6 + y^6 (Hess W >= (1/100) I_2 everywhere on R^2), the smooth full-support strictly log-concave even tilt d nu(x, y) proportional to exp(-5000 (y - x/2)^2 - (1/200)(x^2 + y^2)) d mu(x, y), and the even quadratic polynomial psi(x, y) = 2 y^2 - x y, high-precision Gauss-Legendre quadrature (mpmath, dps = 50) gives RHS - LHS > +0.2579 > 0 (converged value +0.2579605970924689958...), violating the hereditary convexity inequality. In the exact degenerate limit (eps = 0, p = 6, m = 1/2), exact rational arithmetic gives LHS = 254/13, RHS = 3364/169, and RHS - LHS = 62/169 > 0.
 
-4. Contextual status of the (B)-conjecture: Hereditary convexity is strictly stronger than both the dimensional Brunn-Minkowski conjecture and the (B)-conjecture. In R^2, both hold for all even log-concave measures (Saroglou 2014/2016). In general dimensions n >= 3, on 23 September 2026 OpenAI released "The logarithmic Brunn-Minkowski conjecture" together with a Lean 4 formalization (`github.com/openai/math`, Family 091, also noted in arXiv:2611.08283v1), deriving the scalar-dilation (B)-conjecture for all even log-concave Radon measures via Saroglou's transfer theorem without touching hereditary convexity or arXiv:2506.16941v1. Independent exact 3D polytope volume screening across 3,150 random and structured origin-symmetric pairs (K, L) and 24 hill-climbing restarts produced 0 violations of log-concavity of t -> vol_3(e^t K cap L).
+4. Contextual status of the (B)-conjecture: In R^2, hereditary convexity is strictly stronger than both the dimensional Brunn-Minkowski conjecture and the (B)-conjecture. In R^2, both hold for all even log-concave measures (Saroglou 2014/2016). In general dimensions n >= 3, on 23 September 2026 OpenAI released "The logarithmic Brunn-Minkowski conjecture" together with a Lean 4 formalization (`github.com/openai/math`, Family 091, also noted in arXiv:2611.08283v1), deriving the scalar-dilation (B)-conjecture for all even log-concave Radon measures via Saroglou's transfer theorem without touching hereditary convexity or arXiv:2506.16941v1. Independent exact 3D polytope volume screening across 3,150 random and structured origin-symmetric pairs (K, L) and 24 hill-climbing restarts produced 0 violations of log-concavity of t -> vol_3(e^t K cap L).
 
 ## 2. Literature Context Through 30 Dec 2026
 
@@ -146,7 +148,7 @@ Finally, if S_# mu is hereditarily convex for some S in GL_n(R), then the densit
 
 ### Remark (Strict Smoothness, Full Support, and Compact C^inf_+ Domains)
 
-Whenever <g(u), q> != 0, we have Phi(eps_0) > 0 for some small eps_0 != 0. Since E_{nu_alpha}[F(x)] -> E_{nu_u}[F(t u)] as alpha -> inf for all terms in Phi(eps_0), there exists a finite alpha_0 > 0 such that the strict violation holds for the smooth, full-support, strictly log-concave even probability measure nu_{alpha_0} on all of R^n and the single even quadratic polynomial psi = psi_{A_0 + eps_0 B}.
+Whenever <g(u), q> != 0, we have Phi(eps_0) > 0 for some small eps_0 != 0. Since E_{nu_alpha}[F(x)] -> E_{nu_u}[F(t u)] as alpha -> inf for all terms in Phi(eps_0), there exists a finite alpha_0 > 0 such that the strict violation holds for the smooth, full-support, log-concave (strictly so when W is strictly convex) even probability measure nu_{alpha_0} on all of R^n and the single even quadratic polynomial psi = psi_{A_0 + eps_0 B}.
 
 Likewise, replacing nu_alpha by the conditioned measure d eta_{delta, R} = mu(K_{delta, R})^{-1} 1_{K_{delta, R}} d mu on either the compact symmetric slab K_{delta, R} = {|q . x| <= delta, |u . x| <= R} or the compact C^inf_+ origin-symmetric ellipsoid E_{delta, R} = {(|P_{u^perp} x| / delta)^2 + (<u, x> / R)^2 <= 1} yields the same 1D limit nu_u as delta -> 0^+ and R -> inf, refuting hereditary convexity even under the restricted hypothesis noted after Theorem 1.2 of arXiv:2602.23350v2.
 
