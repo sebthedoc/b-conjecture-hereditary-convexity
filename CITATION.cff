@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this software or proof package, please cite it as below."
+title: "A Necessary Condition for Hereditary Convexity and Disproof of Question 15 / Question 16"
+version: "v1.0.0"
+date-released: "2026-12-30"
+license: "Apache-2.0"
+authors:
+  - family-names: "Sonntag"
+    given-names: "Sebastian"
+    affiliation: "Tampere University"
+keywords:
+  - "hereditary convexity"
+  - "log-concave measures"
+  - "B-conjecture"
+  - "Ball 1-body"
+  - "Brunn-Minkowski inequality"
+references:
+  - type: article
+    title: "Concavity principles for weighted marginals"
+    authors:
+      - family-names: "Cordero-Erausquin"
+        given-names: "Dario"
+      - family-names: "Eskenazis"
+        given-names: "Alexandros"
+    year: 2025
+    identifiers:
+      - type: other
+        value: "arXiv:2506.16941"
+        description: "arXiv preprint identifier"
+  - type: article
+    title: "A strengthening of the dimensional Brunn-Minkowski conjecture implies the (B)-conjecture"
+    authors:
+      - family-names: "Armeniakos"
+        given-names: "Spyridon"
+      - family-names: "Ulivelli"
+        given-names: "Jacopo"
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2602.23350"
+        description: "arXiv preprint identifier"
+  - type: article
+    title: "A centroaffine perspective on improved Brascamp-Lieb and dimensional Brunn-Minkowski inequalities"
+    authors:
+      - family-names: "Armeniakos"
+        given-names: "Spyridon"
+      - family-names: "Kolesnikov"
+        given-names: "Alexander V."
+      - family-names: "Ulivelli"
+        given-names: "Jacopo"
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2611.08283"
+        description: "arXiv preprint identifier"
