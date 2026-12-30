@@ -36,9 +36,6 @@ No error found in Theorem 1, Corollary 2 or the ellipsoid part of the Remark. Bo
 4. That some measure IS hereditarily convex (radial log-concave measures, source Proposition) is not proved; so non-vacuity of the hypothesis of Theorem 1 is shown only for the potential and the class of test measures (two `example`s).
 5. §1.4 / §6 context: strong dimensional Brunn–Minkowski is not refuted or proved; remarks on the (B)-conjecture and on hereditary convexity being strictly stronger than it rest on external results.
 
-## Small wording point in the package
-The Remark calls ν_α "strictly log-concave". For Theorem 1's general W (convex, not strictly) the density exp(-W - α|P x|²/2) need not be strictly log-concave. It is in Corollary 2 with strictly convex W. Nothing depends on it.
-
 ## Difference in method
 The limit α → ∞ is taken after a change of variables by a reflection and a dilation. Positivity of the denominator for finite α (integration by parts in ℝⁿ in the paper) is not needed: it tends to n - 1.
 

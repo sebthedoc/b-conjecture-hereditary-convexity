@@ -1,4 +1,4 @@
-# A Necessary Condition for Hereditary Convexity and Disproof of Question 15 / Question 16
+# A Necessary Condition for Hereditary Convexity
 
 > Correction, 30 December 2026. Question 15 was answered earlier by others: Zhen Wang, "A smooth counterexample to hereditary convexity of even log-concave measures", Zenodo, doi:10.5281/zenodo.25739671, 29 December 2026, posted about 19 hours before our release. Further results here, for which the gate found no earlier source: the necessary condition through Ball's 1-body, the failure for every linear image, and the violation by conditioned measures on convex sets. That search (arXiv, Zenodo, DataCite, GitHub, web) did not cover MathSciNet, zbMATH, journal sites or citation databases.
 
@@ -26,6 +26,8 @@ Summary of outcomes:
 ## 2. Literature Context Through 30 Dec 2026
 
 Relevant literature reviewed directly from source:
+
+- Zhen Wang, "A smooth counterexample to hereditary convexity of even log-concave measures", doi:10.5281/zenodo.25739671 (29 December 2026): answered Question 15 before this package.
 
 - arXiv:1409.4346v2 (Saroglou, Mathematika 62, 2016, pp. 818-841): Proves the log-Brunn-Minkowski inequality and hence the (B)-conjecture for all even log-concave measures in dimension n = 2. Also shows log-BM for Lebesgue measure in dimension n implies the (B)-conjecture for all even log-concave measures in dimension n.
 - arXiv:1411.2538v1 (Marsiglietti, Pacific J. Math. 277, 2015, pp. 187-200): Proves that the (B)-conjecture for all uniform measures on origin-symmetric convex bodies is equivalent to the (B)-conjecture for all even log-concave measures. Also proves the unconditional case.
@@ -237,6 +239,6 @@ Using exact divergence-theorem volume computation V = (1/3) sum_i d_i Area(F_i) 
 
 ## 6. Scope and Remaining Open Questions
 
-1. Theorem 1 and Corollary 2 resolve Question 15 (label `q:ce`) of arXiv:2506.16941v1 (cited as Question 16 in arXiv:2602.23350v2) negatively, even modulo GL_n(R), and even when restricted to conditioned measures d eta = mu(K)^{-1} 1_K d mu on compact origin-symmetric C^inf_+ convex bodies K.
+1. Theorem 1 and Corollary 2 give a negative answer to Question 15 (label `q:ce`) of arXiv:2506.16941v1 (cited as Question 16 in arXiv:2602.23350v2), which Zhen Wang had answered earlier; new here, as far as the gate found, is that it holds even modulo GL_n(R), and even when restricted to conditioned measures d eta = mu(K)^{-1} 1_K d mu on compact origin-symmetric C^inf_+ convex bodies K.
 2. The strong dimensional Brunn-Minkowski condition (eq. (3) of arXiv:2602.23350v2) is not refuted by our counterexample to hereditary convexity.
 3. Whether a weaker gauge-adapted variant of hereditary convexity (replacing |x|^2 / 2 with a function adapted to Ball's body K_1(f)) holds for general even log-concave measures remains open.

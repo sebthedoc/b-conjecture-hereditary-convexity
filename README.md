@@ -1,8 +1,8 @@
-# The (B)-Conjecture and Hereditary Convexity: Necessary Condition and Disproof of Question 15 / Question 16
+# The (B)-Conjecture and Hereditary Convexity: a Necessary Condition
 
 > Correction, 30 December 2026. Question 15 was answered earlier by others: Zhen Wang, "A smooth counterexample to hereditary convexity of even log-concave measures", Zenodo, doi:10.5281/zenodo.25739671, 29 December 2026, posted about 19 hours before our release. Further results here, for which the gate found no earlier source: the necessary condition through Ball's 1-body, the failure for every linear image, and the violation by conditioned measures on convex sets. That search (arXiv, Zenodo, DataCite, GitHub, web) did not cover MathSciNet, zbMATH, journal sites or citation databases.
 
-This standalone package contains a self-contained proof, exact rational and high-precision numerical verification script, and independent audit summary establishing a necessary condition for hereditary convexity of even log-concave probability measures on R^n (n >= 2) and disproving Question 15 (label `q:ce`) of Cordero-Erausquin and Eskenazis (arXiv:2506.16941v1), cited as Question 16 in Armeniakos and Ulivelli (arXiv:2602.23350v2), even modulo GL_n(R).
+This standalone package contains a self-contained proof, exact rational and high-precision numerical verification script, and independent audit summary establishing a necessary condition for hereditary convexity of even log-concave probability measures on R^n (n >= 2) and giving a further negative answer to Question 15 (label `q:ce`; first answered by Zhen Wang) of Cordero-Erausquin and Eskenazis (arXiv:2506.16941v1), cited as Question 16 in Armeniakos and Ulivelli (arXiv:2602.23350v2), even modulo GL_n(R).
 
 ## Main Results
 
